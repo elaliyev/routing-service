@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: routing-service
+
+countries:
+  data:
+    url: https://raw.githubusercontent.com/mledoze/countries/master/countries.json
